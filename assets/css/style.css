@@ -1,0 +1,218 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.developer-introduction {
+    max-width: 800px;
+    border: 1px solid aliceblue;
+    border-radius: 16px;
+    margin: 0 auto;
+    display: flex;
+    gap: 30px;
+    padding: 2rem;
+    margin-top: 30px;
+    margin-bottom: 50px;
+    background-image: linear-gradient(177.6deg, rgba(21, 0, 113, 0.35) 15.3%, rgba(1, 0, 62, 0.27) 91.3%);
+}
+
+.developer-image {
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+    background: #f5f5f5;
+    overflow: hidden;
+}
+
+.developer-image img {
+    width: 200px;
+}
+
+.developer-info ul {
+    list-style: none;
+    font-size: 1rem;
+    color: rgb(55, 54, 54);
+    margin-top: 20px;
+}
+
+.developer-info h2 {
+    font-size: 1.8rem;
+    line-height: 2.5rem;
+}
+
+.developer-info ul li {
+    line-height: 1.5rem;
+}
+
+.profile-btn {
+    padding-top: 30px;
+}
+
+.profile-btn {
+    text-align: center;
+    margin-top: 12px;
+}
+
+.profile-btn a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    padding: 10px 30px;
+    border-radius: 6px;
+    border: 1px solid #0a66c2;
+    background-color: #0a66c2;
+    /* LinkedIn blue */
+    color: #ffffff;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.profile-btn a i {
+    font-size: 16px;
+}
+
+.profile-btn a:hover {
+    background-color: #0758a8;
+    /* darker shade on hover */
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.project-list-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+
+.section-title h2 {
+    font-family: "Heebo", sans-serif;
+    font-weight: 700;
+    font-size: 2rem;
+    margin-bottom: 10px;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+
+.project-list-container .project-card {
+    max-width: 400px;
+    width: 100%;
+    border-radius: 30px;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    padding: 26px;
+}
+
+.project-card .project-image {
+    width: 100%;
+    height: 200px;
+    margin-bottom: 16px;
+    border-radius: 6px;
+    overflow: hidden;
+    background-color: #f5f5f5;
+}
+
+.project-card .project-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.project-card .project-image:hover img {
+    transform: scale(1.05);
+}
+
+.project-description .project-title {
+    font-size: 1.6rem;
+    color: brown;
+}
+.project-description {
+    height: 220px;
+    overflow-y: scroll;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+.project-description .class-date {
+    font-size: 1rem;
+    color: rgb(128, 51, 51);
+    margin-bottom: 20px;
+}
+
+.project-details {
+    color: rgb(51, 50, 50);
+    font-size: 1, 2rem;
+    line-height: 1.5rem;
+    word-break: break-all;
+}
+
+.project-details .chip {
+    list-style: none;
+    padding: 4px 6px;
+    word-break: keep-all;
+    border: 1px solid rgb(190, 190, 190);
+}
+
+.preview-btn {
+    text-align: center;
+    margin-top: 18px;
+}
+
+.preview-btn a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 18px;
+    background-color: #007bff;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+.preview-btn a i {
+    font-size: 16px;
+}
+
+.preview-btn a:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+    margin-top: 40px;
+    background: #05546D;
+}
+
+.footer-container {
+    max-width: 70vw;
+    margin: auto;
+    width: 100%;
+    display: flex;
+    color: white;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-social-media {
+    display: flex;
+    gap: 10px;
+}
+
+.footer-social-media a {
+    text-decoration: none;
+    color: #F4F5F7;
+    background: #04465ac0;
+    padding: 10px;
+    border-radius: 50%;
+}

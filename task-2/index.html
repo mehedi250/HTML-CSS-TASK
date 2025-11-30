@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form | Task -2</title>
+
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body>
+    <section class="form-section">
+        <h1>Student Registration Form</h1>
+        <hr>
+        <br>
+
+        <form action="#" method="post">
+            <div class="flex-align-center">
+                <h3>Please enter relevant information</h3>
+                <div class="w-100">
+                    <hr>
+                </div>
+            </div>
+            <div class="form-section-container">
+                <div class="form-input-section">
+                    <label for="district">District (<small>Institute District: Where you want to do your
+                            course</small>)*</label>
+                    <select id="district" name="district" required>
+                        <option value="">--Select One--</option>
+                        <option value="dhaka">Dhaka</option>
+                        <option value="chittagong">Chittagong</option>
+                    </select>
+
+
+                    <label for="course">Course*</label>
+                    <select id="course" name="course" required>
+                        <option value="">--Select One--</option>
+                        <option value="course1">Course 1</option>
+                        <option value="course2">Course 2</option>
+                    </select>
+
+
+                    <label for="student_name">Student Name*</label>
+                    <input id="student_name" name="student_name" type="text" required>
+
+
+                    <label for="father_name">Father Name*</label>
+                    <input id="father_name" name="father_name" type="text" required>
+
+
+                    <label for="mother_name">Mother Name*</label>
+                    <input id="mother_name" name="mother_name" type="text" required>
+
+
+                    <fieldset>
+                        <legend>Date of Birth*</legend>
+                        <div class="flex-input-container">
+                            <div>
+                                <label for="dob_day">Day:</label>
+                                <select id="dob_day" name="dob_day" required>
+                                    <option value="">Select</option>
+                                    <option>1</option>
+                                    <option>2</option>
+                                    <option>3</option>
+                                    <option>4</option>
+                                    <option>5</option>
+                                    <option>6</option>
+                                    <option>7</option>
+                                    <option>8</option>
+                                    <option>9</option>
+                                    <option>10</option>
+                                    <option>11</option>
+                                    <option>12</option>
+                                    <option>13</option>
+                                    <option>14</option>
+                                    <option>15</option>
+                                    <option>16</option>
+                                    <option>17</option>
+                                    <option>18</option>
+                                    <option>19</option>
+                                    <option>20</option>
+                                    <option>21</option>
+                                    <option>22</option>
+                                    <option>23</option>
+                                    <option>24</option>
+                                    <option>25</option>
+                                    <option>26</option>
+                                    <option>27</option>
+                                    <option>28</option>
+                                    <option>29</option>
+                                    <option>30</option>
+                                    <option>31</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="dob_month">Month:</label>
+                                <select id="dob_month" name="dob_month" required>
+                                    <option value="">Select</option>
+                                    <option>January</option>
+                                    <option>February</option>
+                                    <option>March</option>
+                                    <option>April</option>
+                                    <option>May</option>
+                                    <option>June</option>
+                                    <option>July</option>
+                                    <option>August</option>
+                                    <option>September</option>
+                                    <option>October</option>
+                                    <option>November</option>
+                                    <option>December</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label for="dob_year">Year:</label>
+                                <select id="dob_year" name="dob_year" required>
+                                    <option value="">Select</option>
+                                    <option>2006</option>
+                                    <option>2005</option>
+                                    <option>2004</option>
+                                    <option>2003</option>
+                                    <option>2002</option>
+                                    <option>2001</option>
+                                    <option>2000</option>
+                                </select>
+                            </div>
+
+                        </div>
+                    </fieldset>
+
+
+
+                    <div class="radio-section">
+                        <label>Gender*</label>
+                        <div>
+                            <input id="gender_male" type="radio" name="gender" value="male" required>
+                            <label for="gender_male">Male</label>
+                        </div>
+                        <div>
+                            <input id="gender_female" type="radio" name="gender" value="female">
+                            <label for="gender_female">Female</label>
+                        </div>
+                    </div>
+
+
+                    <div class="radio-section">
+                        <label>Physically Handicapped*</label>
+                        <div>
+                            <input id="ph_yes" type="radio" name="physically_handicapped" value="yes" required>
+                            <label for="ph_yes">Yes</label>
+                        </div>
+                        <div>
+                            <input id="ph_no" type="radio" name="physically_handicapped" value="no">
+                            <label for="ph_no">No</label>
+                        </div>
+                    </div>
+
+                    <label for="email">Email*</label>
+                    <input id="email" name="email" type="email" placeholder="example@mail.com" required>
+                    <span>(e.g: example@mail.com)</span>
+
+                    <label for="phone">Phone (Must be 11 Digits)*</label>
+                    <input id="phone" name="phone" type="tel" pattern="[0-9]{11}" required>
+                    <span>(e.g:0155123456)</span>
+
+                </div>
+
+                <div class="form-input-section">
+                    <label for="id_type">Identification Type*</label>
+                    <select id="id_type" name="id_type" required>
+                        <option value="">Select One</option>
+                        <option value="nid">NID</option>
+                        <option value="birth_certificate">Birth Certificate</option>
+                        <option value="passport">Passport</option>
+                    </select>
+
+
+                    <label for="id_number">Identification No.*
+                        <small>Must be 10 digits for new NID or 17 digits for old NID. If your National ID is 13 digits,
+                            then add your birth year as prefix. Example: 1980XXXXXXXXXXXX</small>
+                    </label>
+                    <input id="id_number" name="id_number" type="text" required>
+
+
+                    <label for="home_district">Home District*</label>
+                    <select id="home_district" name="home_district" required>
+                        <option value="">Select One</option>
+                        <option value="dhaka">Dhaka</option>
+                        <option value="rajshahi">Rajshahi</option>
+                    </select>
+
+
+                    <label for="upazila">Upazila*</label>
+                    <select id="upazila" name="upazila" required>
+                        <option value="">Select One</option>
+                        <option value="upazila1">Upazila 1</option>
+                        <option value="upazila2">Upazila 2</option>
+                    </select>
+
+
+                    <label for="village">Village/House No./Road No./Other Alternative*</label>
+                    <input id="village" name="village" type="text" required>
+
+
+                    <label for="post_office">Post Office*</label>
+                    <input id="post_office" name="post_office" type="text" required>
+
+
+                    <label for="education">Educational Qualification* (Higher Level)</label>
+                    <select id="education" name="education" required>
+                        <option value="">--Select One--</option>
+                        <option value="hsc">HSC</option>
+                        <option value="diploma">Diploma</option>
+                        <option value="graduate">Graduate</option>
+                    </select>
+
+                    <div class="radio-section">
+                        <label>Have any computer?*</label>
+                        <div>
+                            <input id="computer_yes" type="radio" name="have_computer" value="yes" required>
+                            <label for="computer_yes">Yes</label>
+                        </div>
+                        <div>
+                            <input id="computer_no" type="radio" name="have_computer" value="no">
+                            <label for="computer_no">No</label>
+                        </div>
+                    </div>
+
+                    <label for="photograph">Photograph*</label>
+                    <input id="photograph" name="photograph" type="file" accept=".jpg,.jpeg,.png" required>
+                    <p>(File type must be jpg or jpeg or png. Maximum file size 2 mb.)</p>
+
+
+                    <label for="signature">Signature*</label>
+                    <input id="signature" name="signature" type="file" accept=".jpg,.jpeg,.png" required>
+                    <p>(File type must be jpg or jpeg or png. Maximum file size 2 mb.)</p>
+
+
+                    <button type="submit">Submit Data</button>
+                </div>
+            </div>
+
+        </form>
+    </section>
+</body>
+
+</html>

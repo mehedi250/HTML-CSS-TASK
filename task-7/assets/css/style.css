@@ -1,0 +1,170 @@
+a {
+    display: inline-block;
+    text-decoration: none;
+    font-family: sans-serif;
+    font-size: 16px;
+    margin: 6px;
+    border-radius: 6px;
+    transition: 0.2s;
+}
+
+/* Amazon */
+.amazon-main {
+    background: #ffd700;
+    color: #222;
+    padding: 10px 48px;
+}
+
+.amazon-small {
+    background: #ffd700;
+    color: #222;
+    padding: 2px 16px;
+    font-size: 13px;
+}
+
+.amazon-border {
+    border: 2px solid #ececec;
+    color: #444;
+    background: #fff;
+    padding: 4px 16px;
+    font-size: 13px;
+}
+
+/* Techcrunch */
+.tc-main {
+    background: #20c933;
+    color: #fff;
+    padding: 14px 48px;
+    font-weight: bold;
+}
+
+.tc-main:hover {
+    opacity: 0.9;
+}
+
+.tc-border {
+    border: 2px solid #222;
+    padding: 14px 48px;
+    color: #222;
+    background: #fff;
+    font-weight: bold;
+}
+
+/* Producthunt */
+.ph-main {
+    background: #d45321;
+    color: #fff;
+    padding: 6px 24px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.ph-border {
+    border: 1.5px solid #ececec;
+    color: #444;
+    background: #fff;
+    padding: 3px 16px;
+    font-size: 14px;
+    text-transform: uppercase;
+}
+
+.ph-white {
+    background: #fff;
+    color: #222;
+    border: 1.5px solid #ececec;
+    font-weight: bold;
+    padding: 6px 24px;
+    text-transform: uppercase;
+}
+
+/* Indie Hackers */
+.ih-main {
+    background: linear-gradient(90deg, #eb4f83, #fa6a3a);
+    color: #fff;
+    padding: 10px 32px;
+}
+
+.ih-alt {
+    background: #fa6a3a;
+    color: #fff;
+    padding: 8px 22px;
+}
+
+/* Buy me a coffee */
+.bmc-main {
+    background: #fdcf3b;
+    color: #222;
+    padding: 14px 60px;
+    font-size: 19px;
+    border-radius: 22px;
+}
+
+.bmc-border {
+    background: #ececec;
+    color: #333;
+    padding: 8px 20px;
+    border-radius: 12px;
+}
+
+.bmc-small {
+    background: #ececec;
+    color: #888;
+    padding: 6px 18px;
+    border-radius: 9px;
+    font-size: 14px;
+}
+
+/* HEY */
+.hey-main {
+    background: linear-gradient(90deg, #6844ff, #0ea2e4);
+    color: #fff;
+    padding: 12px 40px;
+    border-radius: 18px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* Slack */
+.slack-main {
+    background: #22ab60;
+    color: #fff;
+    padding: 9px 28px;
+}
+
+.slack-border {
+    border: 2px solid #22ab60;
+    color: #22ab60;
+    background: #fff;
+    padding: 8px 26px;
+}
+
+.slack-simple {
+    border: 2px solid #ececec;
+    color: #222;
+    background: #fff;
+    padding: 6px 22px;
+}
+
+.slack-small {
+    border: 1px solid #ececec;
+    color: #555;
+    background: #fff;
+    padding: 4px 14px;
+    font-size: 13px;
+}
+
+/* RemoteOK */
+.rok-main {
+    background: #fc5246;
+    color: #fff;
+    padding: 10px 32px;
+    font-weight: bold;
+}
+
+.rok-border {
+    border: 2px solid #fc5246;
+    color: #fc5246;
+    background: #fff;
+    padding: 10px 32px;
+    font-weight: bold;
+}

@@ -1,0 +1,538 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+
+.navbar-area {
+    background-color: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navebar {
+    width: 100%;
+    max-width: 70vw;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+
+}
+
+.navebar .logo {
+    width: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.navebar .menu {
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.navebar ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    padding: 0;
+    margin: 0;
+}
+
+.navebar ul li a {
+    text-decoration: none;
+    font-size: 18px;
+    color: #2D2F30;
+}
+
+.navebar ul li a:hover {
+    color: #000000;
+}
+
+.hero-area {
+    background: #F9F8F9;
+    width: 100%;
+    padding-left: 200px;
+}
+
+.hero-area .hero {
+    display: flex;
+    width: 100%;
+    margin: auto;
+}
+
+.hero-text {
+    width: 50%;
+    padding-top: 150px;
+}
+
+.hero-img {
+    width: 30%;
+    margin-left: -180px;
+}
+
+.hero-img img {
+    width: 550px;
+}
+
+.hero-text .hero-title {
+    font-size: 90px;
+    font-weight: 700;
+    color: #094B72;
+    line-height: 120%;
+    margin-bottom: 20px;
+}
+
+.hero-text .hero-subtitle {
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 158%;
+    letter-spacing: 0.5px;
+    vertical-align: middle;
+    color: #4F4F4F;
+    width: 80%;
+}
+
+.hero-btn-div {
+    padding-top: 30px;
+    padding-bottom: 30px;
+
+}
+
+.hero-btn {
+    display: inline-block;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 16px;
+    letter-spacing: 8%;
+    background: #094B72;
+    color: white;
+    padding: 25px 40px;
+    border-radius: 8px;
+}
+
+.hero-company-p {
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 140%;
+    letter-spacing: 4%;
+    vertical-align: middle;
+    color: #848484;
+}
+
+.company-logo {
+    padding-top: 20px;
+    width: 400px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.company-logo div {
+    width: 50%;
+    padding: 12px 0px;
+}
+
+.services-area {
+    width: 100%;
+    padding: 100px 70px 90px 0px;
+    background: #F2FCFF;
+    display: flex;
+    justify-content: center;
+}
+
+.services-area .services {
+    width: 75vw;
+    display: flex;
+    gap: 50px;
+}
+
+.services-area .services .services-text {
+    width: 40%;
+}
+
+.services-area .services-details {
+    width: 60%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.services-area .services-title {
+    font-family: "Playfair Display", serif;
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 120%;
+    letter-spacing: 0.32px;
+    color: #1E1E1E;
+    margin-bottom: 24px;
+}
+
+.services-area .services-para {
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 36px;
+    letter-spacing: 0.5px;
+    color: #8B8C8C;
+}
+
+.services-area .services-details .single-service {
+    width: calc(50% - 15px);
+    top: 126px;
+    left: 925px;
+    border-radius: 8px;
+    padding: 24px;
+    background: #FCFCFC;
+    box-shadow: 0px 18px 58px 16px #0000000F;
+}
+
+.services-area .services-details .single-service img {
+    height: 37px;
+    margin-bottom: 20px;
+}
+
+.services-area .services-details .single-service h3 {
+    font-family: "Playfair Display", serif;
+    font-weight: 700;
+    font-size: 22px;
+    line-height: 28px;
+    letter-spacing: 0.5px;
+    margin-bottom: 18px;
+    color: #363940;
+
+}
+
+.services-area .services-details .single-service p {
+    font-family: "Plus Jakarta", serif;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 24px;
+    letter-spacing: 0.3px;
+    color: #8B8C8C;
+}
+
+
+
+.stats-area {
+    width: 100%;
+    padding: 70px 0;
+    /* background-image: url(""); */
+    background-size: cover;
+    background-position: center;
+
+
+    background-repeat: no-repeat;
+}
+
+.stats-area .stats {
+    max-width: 800px;
+    margin: auto;
+    text-align: center;
+    color: white;
+}
+
+.stats-area .stats .stats-title {
+    font-family: "Playfair Display", serif;
+    font-weight: 900;
+    font-size: 48px;
+    line-height: 58px;
+    letter-spacing: 0.5%;
+    text-align: center;
+
+}
+
+.stats-area .stats .stats-para {
+    font-family: "Poppins", sans-serif;
+    margin-bottom: 60px;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 32px;
+    letter-spacing: 0.5px;
+    text-align: center;
+}
+
+.stats-area .stats-info {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+
+.stats-area .single-stat {
+    width: 33.33%;
+}
+
+.stats-area .single-stat:nth-child(2) {
+    border-left: 1px solid rgba(255, 255, 255, 0.4);
+    border-right: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.single-stat-title {
+    font-family: "Poppins", sans-serif;
+    font-weight: 800;
+    font-size: 48px;
+    line-height: 64px;
+    letter-spacing: 0%;
+    text-align: center;
+}
+
+.single-stat-para {
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 32px;
+    letter-spacing: 0.3%;
+    text-align: center;
+}
+
+.testimonial-area {
+    width: 100%;
+    padding: 100px 0;
+    background: #F4FBFF;
+}
+
+.testimonial {
+    max-width: 70vw;
+    margin: auto;
+}
+
+.testimonial-container {
+    display: flex;
+    width: 100%;
+    gap: 50px;
+}
+
+.testimonial-card {
+    position: relative;
+    padding: 28px;
+    background: white;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0px 10px 20px 0px #29292A12;
+}
+
+.testimonial-title {
+    font-family: "Playfair Display", sans-serif;
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 64px;
+    letter-spacing: 0.5px;
+    margin-bottom: 30px;
+    text-align: center;
+    color: #2D2F30;
+}
+
+.testimonial-exp-title {
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 28px;
+    letter-spacing: 0%;
+    margin-bottom: 6px;
+    text-align: center;
+
+}
+
+.testimonial-card p {
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 24px;
+    letter-spacing: 0.5px;
+    text-align: center;
+    color: #4F4F4F;
+
+}
+
+.testimonial-card span {
+    position: absolute;
+    height: 15px;
+    width: 15px;
+    left: 50%;
+    bottom: 0;
+    margin-bottom: -9px;
+    rotate: 45deg;
+    background: white;
+}
+
+.clint-details {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px 0px;
+    margin-bottom: 20px;
+}
+
+.clint-img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: white;
+    overflow: hidden;
+}
+
+.clint-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.clint-text h3 {
+    font-family: "Inter", sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 28px;
+    letter-spacing: 0%;
+    color: #151617;
+}
+
+.clint-text p {
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    color: #4F4F4F;
+}
+
+.contact-area {
+    width: 100%;
+    padding-left: 15vw;
+    background: #ffffff;
+}
+
+.contact-container {
+    display: flex;
+    gap: 20px;
+}
+
+.contact-text {
+    width: 100%;
+    padding-top: 50px;
+}
+
+.contact-title {
+    font-family: "Playfair Display", serif;
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 64px;
+    letter-spacing: 0.5px;
+    margin-bottom: 30px;
+}
+
+.contact-pera {
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 36px;
+    letter-spacing: 0.5px;
+    color: #4F4F4F;
+}
+
+.contact-btn-div {
+    padding-top: 50px;
+}
+
+.contact-btn {
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 16px;
+    letter-spacing: 8%;
+    background: #094B72;
+    color: white;
+    padding: 20px 40px;
+    border-radius: 8px;
+}
+
+.footer-area {
+    width: 100%;
+    background: #0F6E8C;
+    padding-top: 70px;
+    color: #F4F5F7;
+}
+
+.footer-top-container {
+    max-width: 70vw;
+    margin: auto;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-company-logo {
+    width: 50%;
+}
+
+.footer-links {
+    display: flex;
+    gap: 80px;
+}
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+    padding-bottom: 50px;
+    margin-top: 26px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 28px;
+    letter-spacing: 0%;
+    color: #EEEFF4;
+}
+
+.footer-links li {
+    margin-bottom: 14px;
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+    background: #05546D;
+}
+
+.footer-container {
+    max-width: 70vw;
+    margin: auto;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-social-media {
+    display: flex;
+    gap: 10px;
+}
+
+.footer-social-media a {
+    text-decoration: none;
+    color: #F4F5F7;
+    background: #04465ac0;
+    padding: 10px;
+    border-radius: 50%;
+}
+
+
+/*  common css */
+.cursor-pointer {
+    cursor: pointer;
+}

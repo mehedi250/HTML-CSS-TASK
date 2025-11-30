@@ -1,0 +1,196 @@
+body {
+    background: #e5e8ec;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.container {
+    text-align: center;
+    padding: 40px 0;
+}
+
+h1 {
+    font-size: 3em;
+    color: #222;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+p {
+    color: #555;
+    margin-bottom: 40px;
+}
+
+.button-row {
+    margin-bottom: 23px;
+}
+
+.btn {
+    text-decoration: none;
+    color: #fff;
+    display: inline-block;
+    font-size: 1.15em;
+    padding: 14px 38px;
+    margin: 9px 14px;
+    border-radius: 11px;
+    box-shadow: 0 5px 20px 0 rgba(70, 70, 70, 0.13);
+    background: #333;
+    transition: transform 0.18s, box-shadow 0.19s, background 0.21s;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    position: relative;
+}
+
+/* Blue */
+.btn.blue {
+    background: linear-gradient(90deg, #0f2027 0%, #2c5364 100%);
+}
+
+.btn.blue:hover {
+    box-shadow: 0 12px 36px rgba(44, 83, 100, 0.15), 0 1px 2px rgba(80, 80, 80, 0.03);
+    transform: translateY(-3px) scale(1.04);
+}
+
+/* Purple */
+.btn.purple {
+    background: linear-gradient(90deg, #8224e3, #a135ef);
+}
+
+.btn.purple:hover {
+    box-shadow: 0 12px 36px rgba(130, 36, 227, 0.12);
+    transform: translateY(-3px) scale(1.04);
+}
+
+/* Sky */
+.btn.sky {
+    background: linear-gradient(89deg, #00c6ff, #0072ff);
+}
+
+.btn.sky:hover {
+    box-shadow: 0 12px 36px rgba(0, 114, 255, 0.14);
+    transform: translateY(-3px) scale(1.04);
+}
+
+/* Mint */
+.btn.mint {
+    background: linear-gradient(87deg, #74ebd5, #acb6e5);
+    color: #1c2125;
+}
+
+.btn.mint:hover {
+    box-shadow: 0 12px 36px rgba(116, 235, 213, 0.15);
+    transform: translateY(-3px) scale(1.04);
+}
+
+.btn.orange {
+    background: linear-gradient(90deg, #ff512f, #fd3f31);
+}
+
+.btn.orange:hover {
+    box-shadow: 0 12px 36px rgba(204, 60, 17, 0.15);
+    transform: translateY(-3px) scale(1.04);
+}
+
+.btn.pastel-blue {
+    background: linear-gradient(90deg, #89f7fe, #66a6ff);
+    color: #222;
+}
+
+.btn.pastel-blue:hover {
+    box-shadow: 0 12px 36px rgba(102, 166, 255, 0.10);
+    transform: translateY(-3px) scale(1.04);
+}
+
+.btn.sunset {
+    background: linear-gradient(90deg, #fd6e6a, #ffc371);
+    color: #222;
+}
+
+.btn.sunset:hover {
+    box-shadow: 0 12px 36px rgba(253, 110, 106, 0.11);
+    transform: translateY(-3px) scale(1.04);
+}
+
+.btn.lilac {
+    background: linear-gradient(90deg, #dcedc2, #d1c4e9);
+    color: #333;
+}
+
+.btn.lilac:hover {
+    box-shadow: 0 12px 36px rgba(209, 196, 233, 0.11);
+    transform: translateY(-3px) scale(1.04);
+}
+
+.btn.violet {
+    background: linear-gradient(90deg, #a357fe, #5037cf);
+}
+
+.btn.violet:hover {
+    box-shadow: 0 12px 36px rgba(163, 87, 254, 0.13);
+    transform: translateY(-3px) scale(1.04);
+}
+
+.btn.ocean {
+    background: linear-gradient(90deg, #2152ff, #21d4fd);
+}
+
+.btn.ocean:hover {
+    box-shadow: 0 12px 36px rgba(21, 82, 255, 0.10);
+    transform: translateY(-3px) scale(1.04);
+}
+
+.btn.pink {
+    background: linear-gradient(90deg, #fc4a1a, #f7b733);
+}
+
+.btn.pink:hover {
+    box-shadow: 0 12px 36px rgba(252, 74, 26, 0.12);
+    transform: translateY(-3px) scale(1.04);
+}
+
+.btn.bright-blue {
+    background: linear-gradient(90deg, #08aeea, #2af598);
+}
+
+.btn.bright-blue:hover {
+    box-shadow: 0 12px 36px rgba(8, 174, 234, 0.13);
+    transform: translateY(-3px) scale(1.04);
+}
+
+.btn.green {
+    background: linear-gradient(90deg, #57dd63, #00c99c);
+}
+
+.btn.green:hover {
+    box-shadow: 0 12px 36px rgba(87, 221, 99, 0.16);
+    transform: translateY(-3px) scale(1.04);
+}
+
+.btn.gold {
+    background: linear-gradient(90deg, #ffb347, #ffcc33);
+    color: #222;
+}
+
+.btn.gold:hover {
+    box-shadow: 0 12px 36px rgba(255, 204, 51, 0.13);
+    transform: translateY(-3px) scale(1.04);
+}
+
+.btn.fuchsia {
+    background: linear-gradient(90deg, #f54ea2, #ff7676);
+}
+
+.btn.fuchsia:hover {
+    box-shadow: 0 12px 36px rgba(245, 78, 162, 0.14);
+    transform: translateY(-3px) scale(1.04);
+}
+
+.btn.simple {
+    background: #e5e8ec;
+    color: #333;
+    box-shadow: 0 2px 6px rgba(60, 60, 60, 0.07);
+}
+
+.btn.simple:hover {
+    box-shadow: 0 4px 16px rgba(60, 60, 60, 0.13);
+    transform: translateY(-3px) scale(1.04);
+}
